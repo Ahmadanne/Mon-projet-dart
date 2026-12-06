@@ -1,0 +1,17 @@
+[
+ {
+  "nom": "Four",
+  "prix": 85000,
+  "stock": 15
+ },
+ {
+  "nom": "Blender",
+  "prix": 35000,
+  "stock": 8
+ },
+ {
+  "nom": "Air fryer",
+  "prix": 75000,
+  "stock": 5
+ }
+]
