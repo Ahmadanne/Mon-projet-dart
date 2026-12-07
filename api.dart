@@ -10,8 +10,11 @@ Future<void> main() async {
   if (response.statusCode == 200) {
     String contenu = await response.transform(utf8.decoder).join();
     List<dynamic> publications = jsonDecode(contenu);
-    for (int i =0; i <publications.length; i++) {
-      print("Publication ${i +1} Titre : ${publications[i]["title"]}");
+    for (int i = 0; i < publications.length; i++) {
+      if (i < 5) {
+        print("Publication ${i+1} Titre : ${publications[i]["title"]}");
+        
+      }
     }
     print("Nombre de publication : ${publications.length}");
   } else if (response.statusCode == 404) {
