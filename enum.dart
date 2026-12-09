@@ -5,4 +5,7 @@ void main() {
   print(commande);
   commande = StatutCommande.validee;
   print(commande);
+  for(StatutCommande statut in StatutCommande.values){
+     print("Statut commande ${statut.name} ${statut.index}");
+ }
 }
